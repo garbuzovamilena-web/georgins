@@ -1,0 +1,82 @@
+[
+  {
+    "id": "1",
+    "title": "Нежный рассвет",
+    "vendor_code": "101",
+    "description": "Кремовые и персиковые георгины",
+    "price": 2900,
+    "img": "./images/bouquet1.jpg"
+  },
+  {
+    "id": "2",
+    "title": "Розовое облако",
+    "vendor_code": "102",
+    "description": "Пышные розовые георгины в крафте",
+    "price": 3500,
+    "img": "./images/bouquet2.jpg"
+  },
+  {
+    "id": "3",
+    "title": "Георгиновый вальс",
+    "vendor_code": "103",
+    "description": "Георгины осенних оттенков",
+    "price": 2700,
+    "img": "./images/bouquet3.jpg"
+  },
+  {
+    "id": "4",
+    "title": "Весенний шёпот",
+    "vendor_code": "104",
+    "description": "15 георгинов нежно-розового цвета",
+    "price": 1900,
+    "img": "./images/bouquet4.jpg"
+  },
+  {
+    "id": "5",
+    "title": "Персиковый сад",
+    "vendor_code": "105",
+    "description": "Персиковые георгины",
+    "price": 3100,
+    "img": "./images/bouquet5.jpg"
+  },
+  {
+    "id": "6",
+    "title": "Утро в Провансе",
+    "vendor_code": "106",
+    "description": "Георгины ранее утро",
+    "price": 1600,
+    "img": "./images/bouquet6.jpg"
+  },
+  {
+    "id": "7",
+    "title": "Розовая мечта",
+    "vendor_code": "107",
+    "description": "Нежные розовые георгины",
+    "price": 3800,
+    "img": "./images/bouquet7.jpg"
+  },
+  {
+    "id": "8",
+    "title": "Солнечное настроение",
+    "vendor_code": "108",
+    "description": "Яркие георгины и зелень",
+    "price": 2200,
+    "img": "./images/bouquet8.jpg"
+  },
+  {
+    "id": "9",
+    "title": "Тюльпановое облако",
+    "vendor_code": "109",
+    "description": "25 георгинов в стильной упаковке",
+    "price": 2800,
+    "img": "./images/bouquet9.jpg"
+  },
+  {
+    "id": "10",
+    "title": "Осенний георгин",
+    "vendor_code": "110",
+    "description": "Яркие георгины с декоративными ягодами",
+    "price": 3000,
+    "img": "./images/bouquet10.jpg"
+  }
+]
