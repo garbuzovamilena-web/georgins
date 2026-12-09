@@ -5,7 +5,7 @@
     "vendor_code": "101",
     "description": "Кремовые и персиковые георгины",
     "price": 2900,
-    "img": "./images/bouquet1.jpg"
+    "img": "./images/bouquet1.JPG"
   },
   {
     "id": "2",
@@ -13,7 +13,7 @@
     "vendor_code": "102",
     "description": "Пышные розовые георгины в крафте",
     "price": 3500,
-    "img": "./images/bouquet2.jpg"
+    "img": "./images/bouquet2.JPG"
   },
   {
     "id": "3",
@@ -21,7 +21,7 @@
     "vendor_code": "103",
     "description": "Георгины осенних оттенков",
     "price": 2700,
-    "img": "./images/bouquet3.jpg"
+    "img": "./images/bouquet3.JPG"
   },
   {
     "id": "4",
@@ -29,7 +29,7 @@
     "vendor_code": "104",
     "description": "15 георгинов нежно-розового цвета",
     "price": 1900,
-    "img": "./images/bouquet4.jpg"
+    "img": "./images/bouquet4.JPG"
   },
   {
     "id": "5",
@@ -37,7 +37,7 @@
     "vendor_code": "105",
     "description": "Персиковые георгины",
     "price": 3100,
-    "img": "./images/bouquet5.jpg"
+    "img": "./images/bouquet5.JPG"
   },
   {
     "id": "6",
@@ -45,7 +45,7 @@
     "vendor_code": "106",
     "description": "Георгины ранее утро",
     "price": 1600,
-    "img": "./images/bouquet6.jpg"
+    "img": "./images/bouquet6.JPG"
   },
   {
     "id": "7",
@@ -53,7 +53,7 @@
     "vendor_code": "107",
     "description": "Нежные розовые георгины",
     "price": 3800,
-    "img": "./images/bouquet7.jpg"
+    "img": "./images/bouquet7.JPG"
   },
   {
     "id": "8",
@@ -61,7 +61,7 @@
     "vendor_code": "108",
     "description": "Яркие георгины и зелень",
     "price": 2200,
-    "img": "./images/bouquet8.jpg"
+    "img": "./images/bouquet8.JPG"
   },
   {
     "id": "9",
@@ -69,7 +69,7 @@
     "vendor_code": "109",
     "description": "25 георгинов в стильной упаковке",
     "price": 2800,
-    "img": "./images/bouquet9.jpg"
+    "img": "./images/bouquet9.JPG"
   },
   {
     "id": "10",
@@ -77,6 +77,6 @@
     "vendor_code": "110",
     "description": "Яркие георгины с декоративными ягодами",
     "price": 3000,
-    "img": "./images/bouquet10.jpg"
+    "img": "./images/bouquet10.JPG"
   }
 ]
