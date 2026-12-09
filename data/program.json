@@ -11,7 +11,7 @@
       "type": "student",
       "name": "Гарбузова Милена Руслановна",
       "email": "mirugarbuzova@edu.hse.ru",
-      "photo": "./images/me.jpg",
+      "photo": "./images/me.JPG",
       "alt": "Фото студента",
       "note": "Студентка 2 курса, направление 04.03.01 Химия",
       "kr1Url": "https://garbuzovamilena-web.github.io/Flowers/",
@@ -22,7 +22,7 @@
       "type": "other",
       "name": "Шаповалов Сергей Сергеевич",
       "email": "sshapovalov@hse.ru",
-      "photo": "./images/akruk.jpg",
+      "photo": "./images/akruk.JPG",
       "alt": "Фото академического руководителя",
       "note": "Академический руководитель образовательной программы",
       "siteUrl": "https://www.hse.ru/org/persons/320313590/timetable"
@@ -32,7 +32,7 @@
       "type": "other",
       "name": "Османова Аминат Раджабовна",
       "email": "a.osmanova@hse.ru",
-      "photo": "./images/meneger.jpg",
+      "photo": "./images/meneger.JPG",
       "alt": "Фото менеджера программы",
       "note": "Менеджер образовательной программы «Химия»",
       "siteUrl": "https://www.hse.ru/org/persons/1094763987"
